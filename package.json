@@ -1,0 +1,31 @@
+{
+  "name": "multi-questions",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "esbuild main.js --watch  --platform=node --format=cjs --bundle --outfile=dist/bundle.js --external:Font8x16 --external:Storage --external:Font6x12 --external:FontDylex7x13 ",
+    "prod": "tsx build.ts",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "stamina": "esbuild stamina.js --watch  --platform=node --format=cjs --bundle --outfile=dist/bundle.js --external:Font8x16 --external:Storage",
+    "build": "tsx build.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@types/espruino": "^1.94.10",
+    "esbuild": "^0.24.2",
+    "regression": "^2.0.1"
+  },
+  "devDependencies": {
+    "@swc/helpers": "^0.5.15",
+    "@types/node": "^22.13.4",
+    "@types/regression": "^2.0.6",
+    "esbuild-plugin-es5": "^2.1.1",
+    "espruino": "^0.1.58",
+    "prettier": "^3.5.3",
+    "tsx": "^4.19.3",
+    "typescript": "^5.4.5"
+  }
+}

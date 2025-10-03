@@ -1,0 +1,13 @@
+packages:
+  - '.'
+onlyBuiltDependencies:
+  - '@abandonware/noble'
+  - '@serialport/bindings-cpp'
+  - '@swc/core'
+  - bufferutil
+  - es5-ext
+  - esbuild
+  - usocket
+  - utf-8-validate
+  - wrtc
+  - xpc-connection

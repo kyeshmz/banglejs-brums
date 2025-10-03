@@ -1,0 +1,13 @@
+{
+	"compilerOptions": {
+		"module": "CommonJS",
+		"moduleResolution": "node",
+		"target": "ES5",
+		"lib": ["ES5", "DOM"],
+		"types": ["node"],
+		"esModuleInterop": true,
+		"allowSyntheticDefaultImports": true
+	},
+	"include": ["src/**/*.ts", "src/types/*.d.ts", "build.ts"],
+	"exclude": ["node_modules"]
+}
